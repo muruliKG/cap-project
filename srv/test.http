@@ -1,0 +1,21 @@
+POST http://localhost:4004/odata/v4/training/Orders
+Content-Type: application/json
+
+{
+  "ID": 1,
+  "customer": "Muruli",
+  "items": [
+    {
+      "ID": 1,
+      "product": "Laptop",
+      "quantity": 1,
+      "price": 60000
+    },
+    {
+      "ID": 2,
+      "product": "Mouse",
+      "quantity": 2,
+      "price": 500
+    }
+  ]
+}
